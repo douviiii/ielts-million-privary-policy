@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy & Quyền riêng tư · IELTS Millionaire</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f7f7f8;
+      --text: #121212;
+      --card: #ffffff;
+      --muted: #666666;
+      --accent: #0f62fe;
+      --border: #e5e7eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1115;
+        --text: #f5f7fb;
+        --card: #161922;
+        --muted: #a3a9b6;
+        --border: #252a34;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    header {
+      padding: 32px 18px 12px;
+      text-align: center;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: -0.4px; }
+    .muted { color: var(--muted); font-size: 14px; margin: 0; }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 18px 48px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 18px;
+      margin-top: 16px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+    }
+    h2 { margin: 0 0 10px; font-size: 20px; letter-spacing: -0.2px; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 10px;
+    }
+    .pill::before {
+      content: "•";
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .lang-switch {
+      display: inline-flex;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .lang-btn {
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      cursor: pointer;
+      font-size: 14px;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    }
+    .lang-content { display: none; }
+    .lang-content.active { display: block; }
+    footer { text-align: center; margin-top: 22px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Privacy Policy / Chính sách Quyền riêng tư</h1>
+    <p class="muted">Áp dụng cho ứng dụng IELTS Millionaire</p>
+    <p class="pill">Cập nhật lần cuối: 11/12/2025</p>
+    <div class="lang-switch">
+      <button class="lang-btn active" data-lang="vi">Tiếng Việt</button>
+      <button class="lang-btn" data-lang="en">English</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="lang-content active" data-lang="vi">
+      <section>
+        <h2>1. Giới thiệu</h2>
+        <p>
+          Chính sách này giải thích cách chúng tôi thu thập, sử dụng và bảo vệ thông tin
+          khi bạn sử dụng ứng dụng IELTS Millionaire. Bằng việc tiếp tục sử dụng, bạn
+          đồng ý với các điều khoản dưới đây.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Thông tin chúng tôi thu thập</h2>
+        <ul>
+          <li>Thông tin thiết bị cơ bản (model, hệ điều hành, ngôn ngữ) để tối ưu trải nghiệm.</li>
+          <li>Dữ liệu sử dụng ẩn danh (tần suất dùng tính năng, lỗi ứng dụng) để cải thiện sản phẩm.</li>
+          <li>Không thu thập thông tin cá nhân nhạy cảm trừ khi có thông báo và được bạn đồng ý.</li>
+        </ul>
+        <p class="muted">Hiện chúng tôi chỉ dùng Firebase Crashlytics/Analytics như mô tả ở mục 5.</p>
+      </section>
+
+      <section>
+        <h2>3. Cách chúng tôi sử dụng thông tin</h2>
+        <ul>
+          <li>Cung cấp và cải tiến tính năng của ứng dụng.</li>
+          <li>Phát hiện và khắc phục lỗi, tăng cường bảo mật.</li>
+          <li>Hỗ trợ người dùng khi có yêu cầu.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Lưu trữ và bảo mật</h2>
+        <ul>
+          <li>Chỉ lưu trữ thông tin trong thời gian cần thiết cho mục đích nêu trên.</li>
+          <li>Mã hóa và các biện pháp kỹ thuật phù hợp được áp dụng để bảo vệ dữ liệu.</li>
+          <li>Không bán hoặc cho thuê thông tin người dùng.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Bên thứ ba</h2>
+        <p>
+          Nếu sử dụng dịch vụ bên thứ ba (ví dụ: quảng cáo, phân tích), dữ liệu có thể
+          được chia sẻ theo điều khoản của họ. Hãy liệt kê cụ thể:
+        </p>
+        <ul>
+          <li>Firebase Crashlytics/Analytics: thu thập báo cáo lỗi, mã thiết bị ẩn danh,
+            phiên bản ứng dụng, thông tin hệ điều hành để chẩn đoán và sửa crash.</li>
+        </ul>
+        <p class="muted">Chúng tôi không bán dữ liệu cho bên thứ ba.</p>
+      </section>
+
+      <section>
+        <h2>6. Quyền của bạn</h2>
+        <ul>
+          <li>Yêu cầu truy cập, cập nhật hoặc xóa dữ liệu liên quan đến bạn (nếu có).</li>
+          <li>Rút lại sự đồng ý đối với các thu thập cần sự cho phép (nếu áp dụng).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. Trẻ em</h2>
+        <p>
+          Ứng dụng không hướng tới trẻ em dưới 13 tuổi và chúng tôi không chủ đích thu
+          thập thông tin từ đối tượng này.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Thay đổi chính sách</h2>
+        <p>
+          Chúng tôi có thể cập nhật chính sách này. Phiên bản mới sẽ có hiệu lực ngay
+          khi đăng tải tại trang này. Ngày cập nhật sẽ được điều chỉnh ở đầu trang.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Liên hệ</h2>
+        <p>
+          Nếu bạn có câu hỏi hoặc yêu cầu về quyền riêng tư, vui lòng liên hệ:
+          <strong>code.with.dobby@gmail.com</strong> hoặc số điện thoại <strong>(+84) 869963501</strong>.
+        </p>
+        <p class="muted">Vui lòng nêu rõ yêu cầu để chúng tôi hỗ trợ nhanh nhất.</p>
+      </section>
+    </div>
+
+    <div class="lang-content" data-lang="en">
+      <section>
+        <h2>1. Introduction</h2>
+        <p>
+          This policy explains how we collect, use, and protect information when you use
+          the IELTS Millionaire app. By continuing to use the app, you agree to the terms
+          below.
+        </p>
+      </section>
+
+      <section>
+        <h2>2. Information We Collect</h2>
+        <ul>
+          <li>Basic device info (model, OS, language) to optimize your experience.</li>
+          <li>Anonymous usage data (feature usage frequency, app errors) to improve the product.</li>
+          <li>No sensitive personal data is collected unless we notify you and obtain consent.</li>
+        </ul>
+        <p class="muted">We currently use only Firebase Crashlytics/Analytics as described in section 5.</p>
+      </section>
+
+      <section>
+        <h2>3. How We Use Information</h2>
+        <ul>
+          <li>Provide and improve app features.</li>
+          <li>Detect and fix errors; enhance security.</li>
+          <li>Support users upon request.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Storage and Security</h2>
+        <ul>
+          <li>Data is retained only as long as needed for the purposes above.</li>
+          <li>Encryption and appropriate technical measures are applied to protect data.</li>
+          <li>We do not sell or rent user information.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Third Parties</h2>
+        <p>
+          If we use third-party services (e.g., ads, analytics), data may be shared under
+          their terms. Please list them clearly:
+        </p>
+        <ul>
+          <li>Firebase Crashlytics/Analytics: collects crash reports, anonymous device IDs,
+            app version, OS info to diagnose and fix crashes.</li>
+        </ul>
+        <p class="muted">We do not sell data to third parties.</p>
+      </section>
+
+      <section>
+        <h2>6. Your Rights</h2>
+        <ul>
+          <li>Request access to, update, or delete data related to you (if any).</li>
+          <li>Withdraw consent for any collection that requires permission (if applicable).</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>7. Children</h2>
+        <p>
+          The app is not directed to children under 13, and we do not intentionally collect
+          data from this audience.
+        </p>
+      </section>
+
+      <section>
+        <h2>8. Policy Changes</h2>
+        <p>
+          We may update this policy. The new version takes effect once posted here. The
+          update date will be adjusted at the top of the page.
+        </p>
+      </section>
+
+      <section>
+        <h2>9. Contact</h2>
+        <p>
+          For any questions or privacy requests, please contact:
+          <strong>code.with.dobby@gmail.com</strong> or phone <strong>(+84) 869963501</strong>.
+        </p>
+        <p class="muted">Please describe your request so we can assist quickly.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    IELTS Millionaire · Chính sách quyền riêng tư
+  </footer>
+
+  <script>
+    const buttons = document.querySelectorAll(".lang-btn");
+    const blocks = document.querySelectorAll(".lang-content");
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lang = btn.dataset.lang;
+        buttons.forEach((b) => b.classList.toggle("active", b === btn));
+        blocks.forEach((block) => {
+          block.classList.toggle("active", block.dataset.lang === lang);
+        });
+        document.documentElement.lang = lang;
+      });
+    });
+  </script>
+</body>
+</html>
